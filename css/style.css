@@ -115,7 +115,7 @@ header {
   margin-inline: auto;
   margin-block-start: 1rem;
   padding-inline: 0.7rem;
-  padding-block: 1rem;
+  padding-block: 0.7rem;
   border-radius: 50vw;
   background-color: var(--white);
 
@@ -160,11 +160,11 @@ header nav li:hover {
   border-bottom: 3px solid var(--clr-deep-navy);
 }
 
-.brand{
+.brand {
   padding: 20px;
-    
-  img{
-      border-radius: 16px
+
+  img {
+    border-radius: 16px;
   }
 }
 
@@ -188,11 +188,9 @@ header nav li:hover {
 @media (width < 48em) {
   header {
     margin-block-start: 0;
-    width: 100%;
-    border-radius: 0;
 
     position: sticky;
-    top: 0;
+    top: 0.6rem;
     left: 0;
 
     z-index: 999;
@@ -219,10 +217,10 @@ header nav li:hover {
 
     position: fixed;
     top: 3.6em;
-    left: 0;
-    width: 100%;
+    left: 10%;
+    width: 80%;
     background-color: var(--white);
-    border-radius: 0 0 6px 6px;
+    border-radius: 20px 20px 20px 20px;
     overflow: hidden;
     z-index: 999;
 
@@ -230,9 +228,9 @@ header nav li:hover {
 
     box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.2);
     transition:
-      opacity 0.1s,
-      height 0.1s,
-      visibility 0.1s;
+      opacity 0.01s,
+      height 0.01s,
+      visibility 0.01s;
   }
 
   #navLinks.open {
@@ -252,12 +250,6 @@ header nav li:hover {
 @media (width <= 998px) {
   header {
     width: 80%;
-  }
-}
-
-@media (width < 768px) {
-  header {
-    width: 100%;
   }
 }
 
@@ -452,19 +444,19 @@ section {
   grid-auto-flow: column;
   grid-auto-columns: 300px;
   overflow-x: scroll;
-
-  scroll-snap-type: x mandatory;
   padding-top: 3rem;
   padding-inline: 1rem;
-  
 
-  /* select the children */
+  /* scroll-snap-type: x mandatory;
+  
+ 
+
+  /* select the children 
   > * {
     scroll-snap-align: center;
     animation: scroller linear both;
     animation-timeline: view(x);
-  
-  }
+  } */
 }
 
 @keyframes scroller {
@@ -481,16 +473,7 @@ section {
   }
 }
 
-@keyframes scroll-left{
-  from{
-    transform: translateX(0);
-  }
-  to{
-    transform: translateX(-50%);
-  }
-}
-
-.testimonials-grid::-webkit-scrollbar, .scroller::-webkit-scrollbar {
+.testimonials-grid::-webkit-scrollbar {
   display: none;
 }
 
@@ -654,7 +637,7 @@ footer input[type="submit"] {
   }
 }
 
-.sustainability-plans ul{
+.sustainability-plans ul {
   padding-inline-start: 1rem;
   padding-block-start: 1rem;
   list-style: square;
@@ -692,8 +675,12 @@ footer input[type="submit"] {
 
   @media (width < 48em) {
     grid-template-columns: 1fr;
-    gap: 0;
+    gap: 1rem;
   }
+}
+
+.worker-image > * {
+  border-radius: 16px;
 }
 
 .btn {
