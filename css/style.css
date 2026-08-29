@@ -438,7 +438,7 @@ section {
 }
 
 /* testimonial section start  */
-.testimonials-grid {
+.scroller__inner {
   display: grid;
   gap: 1rem;
   grid-auto-flow: column;
@@ -459,7 +459,21 @@ section {
   } */
 }
 
-@keyframes scroller {
+/* .scroller[data-animated="true"] {
+  mask: linear-gradient(90deg, transparent, white 20%, white 80%, transparent);
+}
+
+.scroller[data-animated="true"] .scroller__inner {
+  animation: scroll 40s forwards linear infinite;
+}
+
+@keyframes scroll {
+  to {
+    transform: translate(calc(-50% - 0.5rem));
+  }
+} */
+
+/* @keyframes scroller {
   0%,
   100% {
     opacity: 0.5;
@@ -471,9 +485,9 @@ section {
     opacity: 1;
     scale: 1;
   }
-}
+} */
 
-.testimonials-grid::-webkit-scrollbar {
+.scroller__inner::-webkit-scrollbar {
   display: none;
 }
 

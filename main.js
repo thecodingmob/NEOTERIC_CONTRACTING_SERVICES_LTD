@@ -1,4 +1,5 @@
 const menubar = document.getElementById("menu");
+const scrollers = document.querySelectorAll(".scroller");
 const nav = document.getElementById("navLinks");
 
 menubar.addEventListener("click", () => {
@@ -21,3 +22,22 @@ const io = new IntersectionObserver(
 );
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  addAnimation();
+}
+
+function addAnimation() {
+  scrollers.forEach((scroller) => {
+    scroller.setAttribute("data-animated", true);
+
+    const scrollerInner = scroller.querySelector(".scroller__inner");
+    const scrollerContent = Array.from(scrollerInner.children);
+
+    scrollerContent.forEach((item) => {
+      const duplicatedItem = item.cloneNode(true);
+      duplicatedItem.setAttribute("aria-hidden", true);
+
+      scrollerInner.appendChild(duplicatedItem);
+    });
+  });
+}
