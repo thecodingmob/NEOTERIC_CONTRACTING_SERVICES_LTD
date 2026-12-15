@@ -2,507 +2,372 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Building with excellence, delivery with integrity, and creating lasting value through professional contracting services"
+      content="Neoteric Contracting Services Limited provides general contracting, facility management and maintenance for residential, commercial and industrial clients in Nigeria."
     />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>NEOTERIC CONTRACTING SERVICES LIMITED</title>
+    <meta name="theme-color" content="#0b1f6e" />
+    <title>Neoteric Contracting Services Limited</title>
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="fontawesome/css/fontawesome.css" />
-    <link rel="stylesheet" href="fontawesome/css/solid.css" />
-    <link rel="stylesheet" href="fontawesome/css/brands.css" />
-
-    <link rel="shortcut icon" href="./images/logo.jpg" type="image/x-icon" />
   </head>
   <body>
-    <header>
-      <div class="logo-content">
-        <a href="index.html">
-          <img src="./images/logo.jpg" alt="website logo" class="logo" />
-        </a>
-      </div>
-      <nav id="navLinks">
-        <ul>
-          <li><a href="/index.html">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#contactus">Contact</a></li>
-          <li>
-            <a href="about.html"> <i class="fa-solid fa-user"></i> Portfolio</a>
-          </li>
-        </ul>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <div class="menu">
-        <button id="menu">
-          <i class="fa-solid fa-bars"></i>
+    <div class="ticker" aria-label="Company summary">
+      <div class="ticker-track">
+        <span>General contracting</span><span aria-hidden="true">●</span>
+        <span>Facility management</span><span aria-hidden="true">●</span>
+        <span>Maintenance</span><span aria-hidden="true">●</span>
+        <span>Ikorodu, Lagos</span><span aria-hidden="true">●</span>
+        <span>Residential / Commercial / Industrial</span><span aria-hidden="true">●</span>
+        <span>General contracting</span><span aria-hidden="true">●</span>
+        <span>Facility management</span><span aria-hidden="true">●</span>
+        <span>Maintenance</span><span aria-hidden="true">●</span>
+        <span>Ikorodu, Lagos</span><span aria-hidden="true">●</span>
+        <span>Residential / Commercial / Industrial</span><span aria-hidden="true">●</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Neoteric Contracting Services home">
+          <img src="images/logo.jpg" alt="" width="48" height="48" />
+          <span class="brand-text">
+            <strong>NEOTERIC</strong>
+            <small>Contracting Services Ltd</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-button"
+          id="menuButton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
         </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#why-us">Why us</a>
+          <a href="about.html">Company</a>
+          <a class="nav-cta" href="#contact">Request a quote ↗</a>
+        </nav>
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <section class="hero">
-        <div class="wrapper">
-          <p class="hero-eyebrow">Welcome to</p>
-          <div class="hero-content reveal">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Neoteric Contracting Services Limited</p>
             <h1>
-              <span class="inline-color-blue">NEO</span>TERIC
-              <span class="h2">CONTRACTING</span>
-              <span class="inline-color-blue">SERVICES</span>
+              <span class="hero-word">Build.</span>
+              <span class="hero-word hero-word--outline">Maintain.</span>
+              <span class="hero-word hero-word--block">Deliver.</span>
             </h1>
-            <h2></h2>
-            <p class="sub-text">
-              Your trusted partner for innovative, reliable and comprehensive
-              contracting solutions, delivering excellence, quality and value in
-              every project.
+            <p class="hero-lead">
+              General contracting, facility management and maintenance for
+              residential, commercial and industrial properties — handled by
+              one accountable team.
             </p>
+            <div class="hero-actions">
+              <a class="button button--primary" href="#contact">Request a quote ↗</a>
+              <a class="button button--ghost" href="#services">See services</a>
+            </div>
+            <dl class="hero-meta" aria-label="Client types">
+              <div><dt>01</dt><dd>Residential</dd></div>
+              <div><dt>02</dt><dd>Commercial</dd></div>
+              <div><dt>03</dt><dd>Industrial</dd></div>
+            </dl>
           </div>
 
-          <div class="hero-cta reveal">
-            <a href="#portfolio" class="btn">Ongoing Projects</a>
-            <a href="#testimonials" class="btn">Our Achievements</a>
-          </div>
+          <figure class="hero-visual">
+            <img
+              src="images/blue-branded.jpg"
+              alt="Neoteric team member wearing navy branded workwear and a white safety helmet"
+              width="1280"
+              height="1024"
+              fetchpriority="high"
+            />
+            <figcaption>Contracting / Facilities / Maintenance</figcaption>
+            <span class="hero-circle hero-circle--large" aria-hidden="true"></span>
+            <span class="hero-circle hero-circle--small" aria-hidden="true"></span>
+          </figure>
         </div>
       </section>
 
-      <section class="about" id="about">
-        <div class="wrapper">
-          <div class="text-center reveal">
-            <h2>Who Are We?</h2>
+      <div class="service-strip" aria-hidden="true">
+        <div class="service-strip-track">
+          <span>Electrical</span><span>Repairs</span><span>Renovation</span>
+          <span>Plumbing</span><span>Deep cleaning</span><span>Mechanical</span>
+          <span>Preventive maintenance</span><span>Facility upkeep</span>
+          <span>Electrical</span><span>Repairs</span><span>Renovation</span>
+          <span>Plumbing</span><span>Deep cleaning</span><span>Mechanical</span>
+          <span>Preventive maintenance</span><span>Facility upkeep</span>
+        </div>
+      </div>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-number">01 / Who we are</p>
+            <h2>One team for the whole property.</h2>
             <p>
-              We believe that quality service is the foundation to every
-              successful project.
+              We create and maintain functional, safe and sustainable
+              environments through technical expertise and disciplined service
+              delivery.
             </p>
           </div>
-          <div class="text-center">
-            <div class="about-content reveal">
+
+          <div class="about-grid">
+            <figure class="about-image frame">
+              <img
+                src="images/about.jpg"
+                alt="Facility team maintaining a bright office space"
+                width="607"
+                height="607"
+                loading="lazy"
+              />
+              <figcaption>Facility care, without the runaround.</figcaption>
+            </figure>
+
+            <div class="about-copy">
+              <p class="statement">
+                Quality service is the foundation of every successful project.
+              </p>
               <p>
                 Neoteric Contracting Services Limited is a professional general
-                contracting, facility management and maintanance company
-                committed to delivering reliable, efficient and high-quality
-                solutions for residential, commercial and industrial clients. We
-                specialize in creating and maintaining functional, safe and
-                sustainable environments through innovative service delivery and
-                technical expertise. With a strong focus on excellence,
-                professionalism and customer satisfaction, we provide tailored
-                solutions that meet the unique needs of every client while
-                maintaining the highest standards in the industry.
+                contracting, facility management and maintenance company. We
+                tailor each engagement to the property, the people using it and
+                the standard it has to meet.
               </p>
-
               <p>
-                Our company is built on integrity, innovation, teamwork and
-                technical competence. We combine modern approaches and industry
-                best practices to deliver projects and maintain services that
-                exceed expectations.
+                Integrity, innovation, teamwork and technical competence shape
+                how we work — from the first inspection to final delivery.
               </p>
+              <div class="fact-grid">
+                <div><strong>2022</strong><span>Established</span></div>
+                <div><strong>2024</strong><span>CAC incorporated</span></div>
+                <div><strong>Lagos</strong><span>Ikorodu base</span></div>
+              </div>
+              <a class="text-link" href="about.html">Read the company story ↗</a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="services" id="services">
-        <div class="wrapper">
-          <div class="text-center margin-block reveal">
-            <h2>What We Do</h2>
+      <section class="section section--blue" id="services">
+        <div class="container">
+          <div class="section-head section-head--light">
+            <p class="section-number">02 / What we do</p>
+            <h2>Services, stripped to the work.</h2>
             <p>
-              Our facility management and maintenance services are designed to
-              ensure seamless comfort, safety, efficiency and proper upkeep of
-              residential, commercial and industrial properties.
+              Eight connected services for keeping buildings safe, functional
+              and presentable.
             </p>
           </div>
 
-          <div class="columns">
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Electrical Work</h3>
-                <p>
-                  We ensure the safe and efficient distribution of power within
-                  a facility.
-                </p>
-              </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-top"><span>01</span><span>Power</span></div>
+              <img src="images/electrical-work.jpg" alt="Technician measuring electrical current" width="736" height="736" loading="lazy" />
+              <h3>Electrical Work</h3>
+              <p>Safe, efficient power distribution within your facility.</p>
+            </article>
 
-              <div class="service-card-image">
-                <img
-                  src="./images/electrical-work.jpg"
-                  alt="A man using an Electrical Gadget to measure electrical currents"
-                />
-              </div>
-            </div>
+            <article class="service-card">
+              <div class="service-top"><span>02</span><span>Fix</span></div>
+              <img src="images/repairs.jpg" alt="Workers repairing wiring at a junction box" width="736" height="736" loading="lazy" />
+              <h3>Repairs</h3>
+              <p>Damaged, faulty or worn-out building parts and equipment, put right.</p>
+            </article>
 
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Repairs</h3>
-                <p>
-                  We focus on fixing damaged, faulty, or worn-out parts of a
-                  building or equipment.
-                </p>
-              </div>
+            <article class="service-card">
+              <div class="service-top"><span>03</span><span>Renew</span></div>
+              <img src="images/renovation.jpg" alt="Workers upgrading an air-conditioning unit during renovation" width="735" height="735" loading="lazy" />
+              <h3>Renovation</h3>
+              <p>Upgrades and remodelling that improve existing spaces and structures.</p>
+            </article>
 
-              <div class="service-card-image">
-                <img
-                  src="./images/repairs.jpg"
-                  alt="men fixing and repairing broken wires at a u-junction box"
-                />
-              </div>
-            </div>
+            <article class="service-card">
+              <div class="service-top"><span>04</span><span>Water</span></div>
+              <img src="images/plumbing.jpg" alt="Plumber repairing pipework" width="736" height="736" loading="lazy" />
+              <h3>Plumbing</h3>
+              <p>Installation, maintenance and repair of water and sanitary systems.</p>
+            </article>
 
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Renovation</h3>
-                <p>
-                  We are involved in upgrading, remodeling, or improving
-                  existing spaces and structures.
-                </p>
-              </div>
+            <article class="service-card">
+              <div class="service-top"><span>05</span><span>Clean</span></div>
+              <img src="images/deepcleaning.jpg" alt="Cleaning team deep-cleaning a property" width="735" height="735" loading="lazy" />
+              <h3>Deep Cleaning</h3>
+              <p>Thorough sanitising of spaces, surfaces and hard-to-reach areas.</p>
+            </article>
 
-              <div class="service-card-image">
-                <img
-                  src="./images/renovation.jpg"
-                  alt="Two men remodeling an AC unit"
-                />
-              </div>
-            </div>
+            <article class="service-card">
+              <div class="service-top"><span>06</span><span>Systems</span></div>
+              <img src="images/mechanical-services.jpg" alt="Mechanical technician carrying a ladder and cable" width="735" height="735" loading="lazy" />
+              <h3>Mechanical Services</h3>
+              <p>HVAC, generators, pumps, elevators and machinery, maintained.</p>
+            </article>
 
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Plumbing</h3>
-                <p>
-                  We manage the installation, maintenance, and repair of water
-                  supply systems, pipes, fittings, and sanitary equipment.
-                </p>
-              </div>
+            <article class="service-card">
+              <div class="service-top"><span>07</span><span>Prevent</span></div>
+              <img src="images/preventive-maintenance.jpg" alt="Technician inspecting a facility system" width="736" height="736" loading="lazy" />
+              <h3>Preventive Maintenance</h3>
+              <p>Routine inspection and servicing before small faults become failures.</p>
+            </article>
 
-              <div class="service-card-image">
-                <img
-                  src="./images/plumbing.jpg"
-                  alt="a man repairing broken plumbing pipes"
-                />
-              </div>
-            </div>
-
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Deep Cleaning</h3>
-                <p>
-                  Deep cleaning goes beyond regular cleaning by thoroughly
-                  sanitizing and disinfecting spaces, surfaces and hidden areas.
-                </p>
-              </div>
-
-              <div class="service-card-image">
-                <img
-                  src="./images/deepcleaning.jpg"
-                  alt="A man and a woman cleaning a house and properties"
-                />
-              </div>
-            </div>
-
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Mechanical Services</h3>
-                <p>
-                  We involve the maintenance and operation of mechanical systems
-                  such as
-                  <abbr title="hvac">HVAC</abbr> systems, generators, pumps,
-                  elevators and machinery.
-                </p>
-              </div>
-
-              <div class="service-card-image">
-                <img
-                  src="./images/mechanical-services.jpg"
-                  alt="a man dressed in a blue electrcal engineering vest holding a ladder and an electrical wire "
-                />
-              </div>
-            </div>
-
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>Preventive Maintenance</h3>
-                <p>
-                  We provide routine inspections and servicing of equipments and
-                  facility systems before faults occur.
-                </p>
-              </div>
-
-              <div class="service-card-image">
-                <img
-                  src="./images/preventive-maintenance.jpg"
-                  alt="a man pointing to the emergency switch of plumbing pipe connections"
-                />
-              </div>
-            </div>
-
-            <div class="service-card reveal">
-              <div class="service-card-content">
-                <h3>General Facility Maintenance</h3>
-                <p>
-                  We provide continuous upkeep of the property, including
-                  inspections, replacements, servicing and monitoring of
-                  facility assets.
-                </p>
-              </div>
-              <div class="service-card-image">
-                <img
-                  src="./images/general-facility-maintenance.jpg"
-                  alt="A group of people maintaining a server room"
-                />
-              </div>
-            </div>
+            <article class="service-card">
+              <div class="service-top"><span>08</span><span>Upkeep</span></div>
+              <img src="images/general-facility-maintenance.jpg" alt="Facility team maintaining technical equipment" width="736" height="736" loading="lazy" />
+              <h3>General Facility Maintenance</h3>
+              <p>Continuous inspection, replacement, servicing and monitoring.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="brand reveal">
-        <img
-          class="color-branding"
-          src="images/color-branding.jpg"
-          alt="image of a branded paint bucket."
-        />
-      </section>
-
-      <section class="why-us" id="why-us">
-        <div class="text-center">
-          <div class="wrapper reveal">
-            <h2>Why Choose Us</h2>
+      <section class="section" id="why-us">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-number">03 / Why Neoteric</p>
+            <h2>Built on standards.</h2>
             <p>
-              We are committed to delivering value-driven solutions that exceed
-              client expectations while maintaining the highest standards of
-              professionalism, safety, and operational excellence.
+              Professionalism, safety and operational excellence are not
+              decorations. They are the job.
             </p>
           </div>
-        </div>
 
-        <div class="wrapper">
-          <div class="why-us-column">
-            <div class="why-us-card reveal">
-              <h3>Professional and experienced workforce</h3>
-            </div>
-
-            <div class="why-us-card reveal">
-              <h3>Commitment to quality and excellence</h3>
-            </div>
-
-            <div class="why-us-card reveal">
-              <h3>Client-focused approach</h3>
-            </div>
-
-            <div class="why-us-card reveal">
-              <h3>Innovative and cost-effective solutions</h3>
-            </div>
-
-            <div class="why-us-card reveal">
-              <h3>Strong project delivery culture</h3>
-            </div>
-
-            <div class="why-us-card reveal">
-              <h3>Integrity, reliability, and professionalism</h3>
-            </div>
+          <div class="principles">
+            <article><span>01</span><h3>Experienced workforce</h3><p>Professional people with practical, hands-on expertise.</p></article>
+            <article><span>02</span><h3>Quality first</h3><p>A clear commitment to quality and excellence in delivery.</p></article>
+            <article><span>03</span><h3>Client-focused</h3><p>Solutions shaped around each property and client.</p></article>
+            <article><span>04</span><h3>Cost-conscious</h3><p>Innovative approaches that protect value.</p></article>
+            <article><span>05</span><h3>Delivery culture</h3><p>Strong project discipline from scope to completion.</p></article>
+            <article><span>06</span><h3>Integrity</h3><p>Reliability and professionalism in every engagement.</p></article>
           </div>
+
+          <div class="process" aria-label="How to request a quote">
+            <div class="process-title">
+              <p class="section-number">Start here</p>
+              <h3>From problem to quote.</h3>
+            </div>
+            <ol>
+              <li><span>1</span><strong>Tell us the job</strong><p>Call, email or message us with what needs attention.</p></li>
+              <li><span>2</span><strong>Discuss the scope</strong><p>We clarify the work and inspect where necessary.</p></li>
+              <li><span>3</span><strong>Agree the quote</strong><p>You approve the scope before work begins.</p></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery" aria-label="Neoteric at work">
+        <div class="container gallery-grid">
+          <figure class="gallery-main frame">
+            <img src="images/color-branding.jpg" alt="Neoteric branded paint bucket" width="1280" height="1024" loading="lazy" />
+            <figcaption>Brand in the field</figcaption>
+          </figure>
+          <figure class="frame">
+            <img src="images/white-branded.jpg" alt="Neoteric team members in white branded shirts" width="933" height="1280" loading="lazy" />
+            <figcaption>Team standard</figcaption>
+          </figure>
+          <figure class="frame">
+            <img src="images/three-men-working.jpg" alt="Workers carrying out maintenance together" width="736" height="735" loading="lazy" />
+            <figcaption>Work in progress</figcaption>
+          </figure>
+          <figure class="frame">
+            <img src="images/consultation-of-documents.jpg" alt="Reviewing project documents" width="736" height="736" loading="lazy" />
+            <figcaption>Scope before site</figcaption>
+          </figure>
+          <figure class="frame">
+            <img src="images/white-branded-female.jpg" alt="Team member cleaning a floor" width="933" height="1280" loading="lazy" />
+            <figcaption>Care in detail</figcaption>
+          </figure>
         </div>
       </section>
 
       <section class="goal">
-        <div class="text-center reveal">
-          <h2>Our Goal</h2>
-          <p>Our objectives and goals.</p>
-        </div>
-        <div class="wrapper reveal">
+        <div class="container goal-inner">
+          <p class="section-number">04 / Our goal</p>
+          <h2>Comfort. Safety. Efficiency. Value.</h2>
           <p>
-            At Neoteric Contracting Services Ltd, we are dedicated to building
-            lasting relationships through trust, quality workmanship, and
-            outstanding service delivery. Our goal is to provide solutions that
-            improve the comfort, safety, efficiency and value of every property
-            we manage or maintain.
+            To build lasting relationships through trust, quality workmanship
+            and outstanding service — improving every property we manage or
+            maintain.
           </p>
         </div>
       </section>
 
-      <!-- <section class="work" id="workers">
-        <div class="wrapper">
-          <div class="workers-grid column">
-            <div class="worker-image reveal">
-              <img
-                src="./images/blue-branded.jpg"
-                alt=" men in blue work wear."
-              />
-            </div>
-
-            <div class="worker-image reveal">
-              <img
-                src="./images/white-branded.jpg"
-                alt=" men in white and jeans."
-              />
-            </div>
-
-            <div class="worker-image reveal">
-              <img
-                src="./images/white-branded-female.jpg"
-                alt="female cleaning the floor."
-              />
-            </div>
+      <section class="section contact" id="contact">
+        <div class="container">
+          <div class="contact-head">
+            <p class="section-number">05 / Contact</p>
+            <h2>Need a quote?</h2>
+            <p>Tell us what needs building, fixing or maintaining.</p>
           </div>
-        </div>
-      </section> -->
 
-      <section class="testimonial" id="testimomials">
-        <div class="text-center reveal">
-          <div class="wrapper">
-            <h2>Client Testimonials</h2>
-          </div>
-        </div>
-
-        <div class="testimonials-grid scroller">
-          <div class="scroller__inner">
-            <div class="testimonials">
-              <p>
-                "Working with Neoteric Contracting Services has been a rewarding
-                experience. Their reliability, responsiveness, and dedication to
-                excellence have made them a trusted partner."
-              </p>
-
-              <strong>Greenfield Industrial Services Ltd.</strong>
-            </div>
-
-            <div class="testimonials">
-              <p>
-                "The quality of workmanship and attention to detail delivered by
-                Neoteric Contracting Services exceeded our expectations. We look
-                forward to future collaborations."
-              </p>
-              <strong>Crestline Commercial Ventures Ltd.</strong>
-            </div>
-            <div class="testimonials">
-              <p>
-                "Neoteric Contracting Services provided excellent technical
-                support and project management throughout our engagement. We
-                were highly impressed by their professionalism and commitment to
-                quality."
-              </p>
-              <strong> Prime Logistics Nigeria Limited </strong>
-            </div>
-            <div class="testimonials">
-              <p>
-                "Neoteric Contracting Services stands out for its integrity,
-                technical competence, and commitment to client satisfaction. We
-                confidently recommend their services."
-              </p>
-              <strong> Sterling Engineering Solutions Ltd. </strong>
-            </div>
-            <div class="testimonials">
-              <p>
-                "Our renovation and facility upgrade project was handled with
-                remarkable expertise and efficiency. The team's communication
-                and project execution were outstanding."
-              </p>
-              <strong>XYZ Properties & Development Ltd.</strong>
-            </div>
-            <div class="testimonials">
-              <p>
-                "Neoteric Contracting Services demonstrated exceptional
-                professionalism from project commencement to completion. Their
-                attention to detail, quality workmanship, and commitment to
-                delivering on schedule exceeded our expectations."
-              </p>
-              <strong> ABC Manufacturing Limited </strong>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="cta" id="contactus">
-        <div class="text-center reveal">
-          <div class="wrapper">
-            <h2>Need a Quote?</h2>
-            <p>Reach out to us via any of these platforms.</p>
-          </div>
-        </div>
-        <div class="wrapper">
-          <div class="contact-card reveal">
-            <a href="mailto:neotericcontractingservices@gmail.com">
-              <i class="fa-solid fa-envelope"></i>
+          <div class="contact-grid">
+            <a class="contact-card" href="mailto:neotericcontractingservices@gmail.com">
               <span>Email</span>
+              <strong>neotericcontractingservices@gmail.com</strong>
+              <em>Write to us ↗</em>
             </a>
-          </div>
-          <div class="contact-card reveal">
-            <a href="tel:+234 805 310 1363">
-              <i class="fa-solid fa-phone"></i>
+            <a class="contact-card contact-card--cyan" href="tel:+2348053101363">
               <span>Telephone</span>
+              <strong>+234 805 310 1363</strong>
+              <em>Call now ↗</em>
             </a>
-          </div>
-          <div class="contact-card reveal">
-            <a href="tel:+234 806 646 3628">
-              <i class="fa-brands fa-whatsapp"></i>
+            <a class="contact-card contact-card--navy" href="https://wa.me/2348066463628" target="_blank" rel="noopener">
               <span>WhatsApp</span>
+              <strong>+234 806 646 3628</strong>
+              <em>Message us ↗</em>
             </a>
           </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="footer-head">
-        <div class="wrapper">
-          <div class="footer-head-content">
-            <div class="last-company-quote">
-              <a href="index.html"
-                ><img src="./images/logo.jpg" alt="website logo" height="80"
-              /></a>
-              <h3>NEOTERIC CONTRACTING SERVICES LIMITED</h3>
-            </div>
-
-            <div class="quick-links">
-              <h3>Quick Links</h3>
-              <ul class="quick-links">
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contactus">Contact Us</a></li>
-                <li><a href="#services">Services</a></li>
-              </ul>
-            </div>
-
-            <div class="docs">
-              <h3>Resources</h3>
-              <ul>
-                <li><a href="#">Docs</a></li>
-                <li><a href="#">Ebooks</a></li>
-                <li><a href="#">Blogs</a></li>
-              </ul>
-            </div>
-
-            <div class="newsletter">
-              <h3>Company Address</h3>
-
-              <address>
-                <p>No 32, Daniel Adekoya Street eyita estate Ikorodu lagos.</p>
-              </address>
-            </div>
-          </div>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="" width="64" height="64" loading="lazy" />
+          <p><strong>NEOTERIC</strong><br />Contracting Services Limited</p>
         </div>
-
-        <div class="footer-body">
-          <!-- <ul class="social-links">
-            <li>
-              <a href="#">
-                <i class="fa-brands fa-twitter"></i>
-              </a>
-            </li>
-            <li>
-              <a href="#">
-                <i class="fa-brands fa-facebook"></i>
-              </a>
-            </li>
-            <li>
-              <a href="#">
-                <i class="fa-brands fa-linkedin"></i>
-              </a>
-            </li>
-          </ul> -->
+        <nav aria-label="Footer navigation">
+          <h3>Explore</h3>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="about.html">Company</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div>
+          <h3>Address</h3>
+          <address>
+            No 32, Daniel Adekoya Street,<br />
+            Eyita Estate, Ikorodu, Lagos.
+          </address>
+        </div>
+        <div>
+          <h3>Direct</h3>
+          <a href="tel:+2348053101363">+234 805 310 1363</a>
+          <a href="mailto:neotericcontractingservices@gmail.com">Email Neoteric</a>
         </div>
       </div>
-
-      <div class="copyright">
-        <p>&copy; All rights Reserved</p>
-        <small>NEOTERIC CONTRACTING SERVICES LIMITED</small>
+      <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> Neoteric Contracting Services Limited.</p>
+        <p>Build / Maintain / Deliver</p>
       </div>
     </footer>
 

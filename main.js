@@ -1,44 +1,49 @@
-const menubar = document.getElementById("menu");
-const nav = document.getElementById("navLinks");
-const scrollers = document.querySelectorAll(".scroller");
+const menuButton = document.getElementById("menuButton");
+const siteNav = document.getElementById("siteNav");
+const year = document.getElementById("year");
 
-menubar.addEventListener("click", () => {
-  const icon = menubar.querySelector("i");
-  icon.classList.toggle("fa-times");
-  icon.classList.toggle("fa-bars");
-  nav.classList.toggle("open");
-});
-
-const io = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.classList.add("in");
-        io.unobserve(e.target);
-      }
-    });
-  },
-  { threshold: 0.25 },
-);
-document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  addAnimation();
+if (year) {
+  year.textContent = new Date().getFullYear();
 }
 
-function addAnimation() {
-  scrollers.forEach((scroller) => {
-    scroller.setAttribute("data-animated", true);
+if (menuButton && siteNav) {
+  const closeMenu = () => {
+    siteNav.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation menu");
+  };
 
-    const scrollerInner = scroller.querySelector(".scroller__inner");
+  menuButton.addEventListener("click", () => {
+    const isOpen = siteNav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu",
+    );
+  });
 
-    const scrollerContent = Array.from(scrollerInner.children);
+  siteNav.addEventListener("click", (event) => {
+    if (event.target.closest("a")) closeMenu();
+  });
 
-    scrollerContent.forEach((item) => {
-      const duplicatedItem = item.cloneNode(true);
-      duplicatedItem.setAttribute("aria-hidden", true);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+      menuButton.focus();
+    }
+  });
 
-      scrollerInner.appendChild(duplicatedItem);
-    });
+  document.addEventListener("click", (event) => {
+    if (
+      siteNav.classList.contains("open") &&
+      !siteNav.contains(event.target) &&
+      !menuButton.contains(event.target)
+    ) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 900) closeMenu();
   });
 }
