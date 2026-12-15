@@ -22,6 +22,8 @@
 }
 
 html {
+  overflow-x: hidden;
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 110px;
 }
@@ -29,6 +31,7 @@ html {
 body {
   margin: 0;
   overflow-x: hidden;
+  overflow-x: clip;
   background:
     linear-gradient(rgba(11, 31, 110, 0.055) 1px, transparent 1px),
     linear-gradient(90deg, rgba(11, 31, 110, 0.055) 1px, transparent 1px),
@@ -347,6 +350,8 @@ p {
 .hero,
 .page-hero {
   position: relative;
+  overflow: hidden;
+  overflow: clip;
   padding: clamp(56px, 8vw, 110px) 0 clamp(72px, 9vw, 120px);
 }
 
@@ -508,7 +513,7 @@ p {
   border-block: var(--border);
   background: var(--royal);
   color: var(--white);
-  transform: rotate(-1deg) scale(1.02);
+  transform: rotate(-1deg);
 }
 
 .service-strip-track {
@@ -1328,7 +1333,7 @@ p {
   }
 
   .page-hero h1 {
-    font-size: clamp(2.7rem, 13.8vw, 4.6rem);
+    font-size: clamp(2.55rem, 13vw, 4.6rem);
   }
 
   .eyebrow {
