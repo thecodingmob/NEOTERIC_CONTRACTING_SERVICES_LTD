@@ -10,9 +10,9 @@
   --display: "Anton", "Arial Narrow", sans-serif;
   --body: "Space Grotesk", Arial, sans-serif;
   --mono: "Space Mono", "Courier New", monospace;
-  --border: 3px solid var(--navy);
-  --shadow: 8px 8px 0 var(--navy);
-  --shadow-cyan: 10px 10px 0 var(--cyan);
+  --border: 2px solid var(--navy);
+  --shadow: none;
+  --shadow-cyan: none;
 }
 
 *,
@@ -33,10 +33,10 @@ body {
   overflow-x: hidden;
   overflow-x: clip;
   background:
-    linear-gradient(rgba(11, 31, 110, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(11, 31, 110, 0.055) 1px, transparent 1px),
+    linear-gradient(rgba(11, 31, 110, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 31, 110, 0.032) 1px, transparent 1px),
     var(--white);
-  background-size: 44px 44px;
+  background-size: 72px 72px;
   color: var(--navy);
   font-family: var(--body);
   font-size: 18px;
@@ -932,7 +932,7 @@ p {
 .contact-card--navy {
   background: var(--dark-blue);
   color: var(--white);
-  box-shadow: 8px 8px 0 var(--cyan);
+  box-shadow: none;
 }
 
 .contact-card span {
@@ -1177,6 +1177,157 @@ p {
   color: var(--cyan);
 }
 
+/* Minimal constructivist refinement: corporate, restrained, no game-like effects */
+.brand img,
+.site-nav .nav-cta,
+.menu-button,
+.button,
+.hero-meta,
+.hero-visual,
+.service-card,
+.contact-card,
+.gallery-frame {
+  box-shadow: none;
+}
+
+.site-nav .nav-cta:hover,
+.menu-button:hover,
+.button:hover,
+.service-card:hover,
+.contact-card:hover {
+  box-shadow: none;
+  transform: none;
+}
+
+.button {
+  border-radius: 2px;
+  padding: 15px 22px;
+}
+
+.button--primary:hover,
+.site-nav .nav-cta:hover {
+  background: var(--dark-blue);
+}
+
+.site-nav .nav-cta {
+  background: var(--royal);
+  color: var(--white);
+}
+
+.menu-button {
+  background: var(--white);
+}
+
+.eyebrow span {
+  width: 30px;
+  height: 4px;
+  box-shadow: none;
+  transform: none;
+}
+
+.hero,
+.page-hero {
+  padding: clamp(52px, 7vw, 92px) 0 clamp(64px, 8vw, 104px);
+}
+
+.hero::before,
+.page-hero::before {
+  right: -18vw;
+  width: 38vw;
+  opacity: 0.2;
+}
+
+.hero h1,
+.page-hero h1 {
+  margin: 24px 0 26px;
+  font-size: clamp(3.6rem, 7.2vw, 6.8rem);
+  line-height: 0.98;
+}
+
+.hero-word--outline {
+  color: var(--navy);
+  -webkit-text-stroke: 0;
+}
+
+.hero-word--block {
+  padding: 0;
+  background: transparent;
+  color: var(--royal);
+  box-shadow: none;
+  transform: none;
+}
+
+.hero-visual {
+  clip-path: polygon(0 0, 96% 0, 100% 4%, 100% 100%, 4% 100%, 0 96%);
+}
+
+.hero-visual figcaption {
+  left: 18px;
+  transform: none;
+}
+
+.hero-circle {
+  display: none;
+}
+
+.service-strip {
+  background: var(--navy);
+  transform: none;
+}
+
+.service-strip-track {
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  padding: 16px clamp(18px, 4vw, 48px);
+  animation: none;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.service-strip-track span:nth-child(n + 9) {
+  display: none;
+}
+
+.service-strip-track span::after {
+  display: none;
+}
+
+.section {
+  padding: clamp(68px, 8vw, 112px) 0;
+}
+
+.section-head h2,
+.contact-head h2 {
+  font-size: clamp(2.5rem, 5vw, 4.6rem);
+}
+
+.service-card,
+.about-panel,
+.process-step,
+.contact-card,
+.about-image,
+.founder-photo,
+.fact-grid,
+.principles,
+.process,
+.footer-brand img,
+.credential-list,
+.strategy-grid article,
+.image-band figure,
+.sustainability-grid article {
+  box-shadow: none;
+  transform: none;
+}
+
+.service-card img,
+.gallery-frame img {
+  filter: saturate(0.88);
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   .services-grid {
@@ -1214,7 +1365,7 @@ p {
     border: var(--border);
     border-top: 0;
     background: var(--white);
-    box-shadow: 8px 8px 0 var(--cyan);
+    box-shadow: none;
   }
 
   .site-nav.open {
@@ -1329,11 +1480,11 @@ p {
   }
 
   .hero h1 {
-    font-size: clamp(3.65rem, 18vw, 5.4rem);
+    font-size: clamp(3.1rem, 15.5vw, 4.6rem);
   }
 
   .page-hero h1 {
-    font-size: clamp(2.55rem, 13vw, 4.6rem);
+    font-size: clamp(2.35rem, 12vw, 4.2rem);
   }
 
   .eyebrow {
